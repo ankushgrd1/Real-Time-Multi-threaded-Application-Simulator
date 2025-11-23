@@ -1,0 +1,23 @@
+2025-11-21 13:53:35,319 - INFO - logger - Starting Thread Simulator application
+2025-11-21 13:53:35,321 - INFO - logger - ttkthemes package not available, using standard Tk
+2025-11-21 13:53:35,322 - ERROR - logger - Failed to configure matplotlib backend Exception: No module named 'matplotlib'
+2025-11-21 13:53:35,338 - ERROR - logger - Traceback (most recent call last):
+  File "c:\Users\ankus\OneDrive\Desktop\Real-Time-Multi-threaded-Application-Simulator-main (3)\Real-Time-Multi-threaded-Application-Simulator-main\main.py", line 31, in <module>
+    import matplotlib
+ModuleNotFoundError: No module named 'matplotlib'
+
+2025-11-21 13:53:35,419 - DEBUG - logger - Importing matplotlib
+2025-11-21 13:53:35,420 - ERROR - logger - Failed to import matplotlib modules Exception: No module named 'matplotlib'
+2025-11-21 13:53:35,422 - ERROR - logger - Traceback (most recent call last):
+  File "c:\Users\ankus\OneDrive\Desktop\Real-Time-Multi-threaded-Application-Simulator-main (3)\Real-Time-Multi-threaded-Application-Simulator-main\ui.py", line 23, in <module>
+    import matplotlib.pyplot as plt
+ModuleNotFoundError: No module named 'matplotlib'
+
+2025-11-21 13:53:35,423 - ERROR - logger - Failed to import ThreadSimulatorUI Exception: No module named 'matplotlib'
+2025-11-21 13:53:35,424 - ERROR - logger - Traceback (most recent call last):
+  File "c:\Users\ankus\OneDrive\Desktop\Real-Time-Multi-threaded-Application-Simulator-main (3)\Real-Time-Multi-threaded-Application-Simulator-main\main.py", line 39, in <module>
+    from ui import ThreadSimulatorUI
+  File "c:\Users\ankus\OneDrive\Desktop\Real-Time-Multi-threaded-Application-Simulator-main (3)\Real-Time-Multi-threaded-Application-Simulator-main\ui.py", line 23, in <module>
+    import matplotlib.pyplot as plt
+ModuleNotFoundError: No module named 'matplotlib'
+

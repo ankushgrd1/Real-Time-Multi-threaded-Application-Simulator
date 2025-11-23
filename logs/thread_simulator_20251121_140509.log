@@ -1,0 +1,59 @@
+2025-11-21 14:05:09,135 - INFO - logger - Starting Thread Simulator application
+2025-11-21 14:05:09,195 - INFO - logger - ttkthemes package is available
+2025-11-21 14:05:09,528 - INFO - logger - Using matplotlib version 3.10.7
+2025-11-21 14:05:09,528 - INFO - logger - Set matplotlib backend to TkAgg
+2025-11-21 14:05:09,544 - DEBUG - logger - Importing matplotlib
+2025-11-21 14:05:09,961 - INFO - logger - Matplotlib imported successfully
+2025-11-21 14:05:09,962 - DEBUG - logger - Importing simulator modules
+2025-11-21 14:05:09,967 - INFO - logger - Simulator modules imported successfully
+2025-11-21 14:05:09,967 - INFO - logger - ttkthemes package is available and imported
+2025-11-21 14:05:09,969 - INFO - logger - Python version: 3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]
+2025-11-21 14:05:09,969 - INFO - logger - Tkinter version: 8.6
+2025-11-21 14:05:10,146 - INFO - logger - Display is available and Tkinter is working
+2025-11-21 14:05:10,153 - INFO - logger - Creating main window
+2025-11-21 14:05:12,817 - INFO - logger - Using ThemedTk with 'arc' theme
+2025-11-21 14:05:12,824 - INFO - logger - Initializing UI...
+2025-11-21 14:05:12,830 - INFO - logger - Initializing ThreadSimulatorUI
+2025-11-21 14:05:12,868 - DEBUG - logger - Creating ThreadSimulator instance
+2025-11-21 14:05:12,868 - INFO - logger - Initializing ThreadSimulator
+2025-11-21 14:05:12,889 - INFO - logger - ThreadSimulator initialized successfully
+2025-11-21 14:05:12,897 - DEBUG - logger - Setting window geometry
+2025-11-21 14:05:12,951 - DEBUG - logger - Creating main frame
+2025-11-21 14:05:12,953 - DEBUG - logger - Creating control panel
+2025-11-21 14:05:12,984 - DEBUG - logger - Creating visualization panel
+2025-11-21 14:05:12,984 - DEBUG - logger - Creating notebook for visualization tabs
+2025-11-21 14:05:12,985 - DEBUG - logger - Creating thread visualization tab
+2025-11-21 14:05:12,986 - DEBUG - logger - Setting up matplotlib figure for thread visualization
+2025-11-21 14:05:13,019 - DEBUG - logger - Creating FigureCanvasTkAgg instance
+2025-11-21 14:05:13,081 - DEBUG - logger - Drawing initial canvas
+2025-11-21 14:05:13,232 - INFO - logger - Thread visualization canvas created successfully
+2025-11-21 14:05:13,358 - DEBUG - logger - Creating status bar
+2025-11-21 14:05:13,362 - DEBUG - logger - Setting up initial UI state
+2025-11-21 14:05:13,362 - INFO - logger - Creating example simulation with model: ThreadModelType.MANY_TO_ONE
+2025-11-21 14:05:13,363 - INFO - logger - Resetting simulation
+2025-11-21 14:05:13,364 - DEBUG - logger - Created process: Example Process
+2025-11-21 14:05:13,364 - DEBUG - logger - Created semaphore: Resource Semaphore
+2025-11-21 14:05:13,364 - DEBUG - logger - Creating threads for example simulation
+2025-11-21 14:05:13,364 - DEBUG - logger - Created thread: Worker-1
+2025-11-21 14:05:13,364 - DEBUG - logger - Created thread: Worker-2
+2025-11-21 14:05:13,364 - DEBUG - logger - Created thread: Worker-3
+2025-11-21 14:05:13,365 - DEBUG - logger - Created thread: Worker-4
+2025-11-21 14:05:13,365 - DEBUG - logger - Created thread: Worker-5
+2025-11-21 14:05:13,365 - DEBUG - logger - Setting threading model to: ThreadModelType.MANY_TO_ONE
+2025-11-21 14:05:13,365 - INFO - logger - Set threading model to Many-to-One
+2025-11-21 14:05:13,365 - INFO - logger - Example simulation created successfully
+2025-11-21 14:05:13,366 - DEBUG - logger - Starting UI update loop
+2025-11-21 14:05:13,367 - INFO - logger - ThreadSimulatorUI initialization complete
+2025-11-21 14:05:13,367 - INFO - logger - UI initialized successfully
+2025-11-21 14:05:13,367 - DEBUG - logger - Bringing window to foreground
+2025-11-21 14:05:26,286 - INFO - logger - Closing ThreadSimulatorUI
+2025-11-21 14:05:26,400 - ERROR - logger - Application failed to start Exception: can't invoke "raise" command: application has been destroyed
+2025-11-21 14:05:26,407 - ERROR - logger - Traceback (most recent call last):
+  File "c:\Users\ankus\OneDrive\Desktop\Real-Time-Multi-threaded-Application-Simulator-main (3)\Real-Time-Multi-threaded-Application-Simulator-main\main.py", line 96, in <module>
+    root.lift()
+    ~~~~~~~~~^^
+  File "C:\Users\ankus\AppData\Local\Programs\Python\Python313\Lib\tkinter\__init__.py", line 1172, in tkraise
+    self.tk.call('raise', self._w, aboveThis)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_tkinter.TclError: can't invoke "raise" command: application has been destroyed
+

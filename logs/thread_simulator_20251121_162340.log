@@ -1,0 +1,55 @@
+2025-11-21 16:23:40,697 - INFO - logger - Starting Thread Simulator application
+2025-11-21 16:23:40,834 - INFO - logger - ttkthemes package is available
+2025-11-21 16:23:41,484 - INFO - logger - Using matplotlib version 3.10.7
+2025-11-21 16:23:41,484 - INFO - logger - Set matplotlib backend to TkAgg
+2025-11-21 16:23:41,522 - DEBUG - logger - Importing matplotlib
+2025-11-21 16:23:42,315 - INFO - logger - Matplotlib imported successfully
+2025-11-21 16:23:42,316 - DEBUG - logger - Importing simulator modules
+2025-11-21 16:23:42,329 - INFO - logger - Simulator modules imported successfully
+2025-11-21 16:23:42,329 - INFO - logger - ttkthemes package is available and imported
+2025-11-21 16:23:42,332 - INFO - logger - Python version: 3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]
+2025-11-21 16:23:42,333 - INFO - logger - Tkinter version: 8.6
+2025-11-21 16:23:42,585 - INFO - logger - Display is available and Tkinter is working
+2025-11-21 16:23:42,608 - INFO - logger - Creating main window
+2025-11-21 16:23:47,804 - INFO - logger - Using ThemedTk with 'arc' theme
+2025-11-21 16:23:47,804 - INFO - logger - Initializing UI...
+2025-11-21 16:23:47,805 - INFO - logger - Initializing ThreadSimulatorUI
+2025-11-21 16:23:47,814 - DEBUG - logger - Creating ThreadSimulator instance
+2025-11-21 16:23:47,814 - INFO - logger - Initializing ThreadSimulator
+2025-11-21 16:23:47,814 - INFO - logger - ThreadSimulator initialized successfully
+2025-11-21 16:23:47,815 - DEBUG - logger - Setting window geometry
+2025-11-21 16:23:47,906 - DEBUG - logger - Creating main frame
+2025-11-21 16:23:47,911 - DEBUG - logger - Creating control panel
+2025-11-21 16:23:47,970 - DEBUG - logger - Creating visualization panel
+2025-11-21 16:23:47,971 - DEBUG - logger - Creating notebook for visualization tabs
+2025-11-21 16:23:47,974 - DEBUG - logger - Creating thread visualization tab
+2025-11-21 16:23:47,978 - DEBUG - logger - Setting up matplotlib figure for thread visualization
+2025-11-21 16:23:48,024 - DEBUG - logger - Creating FigureCanvasTkAgg instance
+2025-11-21 16:23:48,108 - DEBUG - logger - Drawing initial canvas
+2025-11-21 16:23:48,310 - INFO - logger - Thread visualization canvas created successfully
+2025-11-21 16:23:48,498 - DEBUG - logger - Creating status bar
+2025-11-21 16:23:48,505 - DEBUG - logger - Setting up initial UI state
+2025-11-21 16:23:48,505 - INFO - logger - Creating example simulation with model: ThreadModelType.MANY_TO_ONE
+2025-11-21 16:23:48,506 - INFO - logger - Resetting simulation
+2025-11-21 16:23:48,507 - DEBUG - logger - Created process: Example Process
+2025-11-21 16:23:48,507 - DEBUG - logger - Created semaphore: Resource Semaphore
+2025-11-21 16:23:48,508 - DEBUG - logger - Creating threads for example simulation
+2025-11-21 16:23:48,508 - DEBUG - logger - Created thread: Worker-1
+2025-11-21 16:23:48,508 - DEBUG - logger - Created thread: Worker-2
+2025-11-21 16:23:48,508 - DEBUG - logger - Created thread: Worker-3
+2025-11-21 16:23:48,509 - DEBUG - logger - Created thread: Worker-4
+2025-11-21 16:23:48,509 - DEBUG - logger - Created thread: Worker-5
+2025-11-21 16:23:48,509 - DEBUG - logger - Setting threading model to: ThreadModelType.MANY_TO_ONE
+2025-11-21 16:23:48,509 - INFO - logger - Set threading model to Many-to-One
+2025-11-21 16:23:48,510 - INFO - logger - Example simulation created successfully
+2025-11-21 16:23:48,511 - DEBUG - logger - Starting UI update loop
+2025-11-21 16:23:48,512 - INFO - logger - ThreadSimulatorUI initialization complete
+2025-11-21 16:23:48,512 - INFO - logger - UI initialized successfully
+2025-11-21 16:23:48,514 - DEBUG - logger - Bringing window to foreground
+2025-11-21 16:25:45,190 - INFO - logger - Resetting simulation
+2025-11-21 16:25:45,192 - INFO - logger - Set threading model to Many-to-One
+2025-11-21 16:25:45,194 - INFO - logger - Starting simulation
+2025-11-21 16:25:45,200 - INFO - logger - Simulation complete
+2025-11-21 16:26:06,131 - INFO - logger - Pausing simulation
+2025-11-21 16:27:12,134 - INFO - logger - Closing ThreadSimulatorUI
+2025-11-21 16:27:12,135 - INFO - logger - Stopping simulation

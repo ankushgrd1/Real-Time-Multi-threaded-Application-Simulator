@@ -1,0 +1,95 @@
+2025-11-21 14:43:38,199 - INFO - logger - Starting Thread Simulator application
+2025-11-21 14:43:38,379 - INFO - logger - ttkthemes package is available
+2025-11-21 14:43:39,286 - INFO - logger - Using matplotlib version 3.10.7
+2025-11-21 14:43:39,286 - INFO - logger - Set matplotlib backend to TkAgg
+2025-11-21 14:43:39,324 - DEBUG - logger - Importing matplotlib
+2025-11-21 14:43:40,344 - INFO - logger - Matplotlib imported successfully
+2025-11-21 14:43:40,345 - DEBUG - logger - Importing simulator modules
+2025-11-21 14:43:40,354 - INFO - logger - Simulator modules imported successfully
+2025-11-21 14:43:40,355 - INFO - logger - ttkthemes package is available and imported
+2025-11-21 14:43:40,356 - INFO - logger - Python version: 3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]
+2025-11-21 14:43:40,356 - INFO - logger - Tkinter version: 8.6
+2025-11-21 14:43:40,722 - INFO - logger - Display is available and Tkinter is working
+2025-11-21 14:43:40,728 - INFO - logger - Creating main window
+2025-11-21 14:43:45,441 - INFO - logger - Using ThemedTk with 'arc' theme
+2025-11-21 14:43:45,443 - INFO - logger - Initializing UI...
+2025-11-21 14:43:45,443 - INFO - logger - Initializing ThreadSimulatorUI
+2025-11-21 14:43:45,456 - DEBUG - logger - Creating ThreadSimulator instance
+2025-11-21 14:43:45,457 - INFO - logger - Initializing ThreadSimulator
+2025-11-21 14:43:45,457 - INFO - logger - ThreadSimulator initialized successfully
+2025-11-21 14:43:45,457 - DEBUG - logger - Setting window geometry
+2025-11-21 14:43:45,511 - DEBUG - logger - Creating main frame
+2025-11-21 14:43:45,514 - DEBUG - logger - Creating control panel
+2025-11-21 14:43:45,542 - DEBUG - logger - Creating visualization panel
+2025-11-21 14:43:45,542 - DEBUG - logger - Creating notebook for visualization tabs
+2025-11-21 14:43:45,543 - DEBUG - logger - Creating thread visualization tab
+2025-11-21 14:43:45,544 - DEBUG - logger - Setting up matplotlib figure for thread visualization
+2025-11-21 14:43:45,587 - DEBUG - logger - Creating FigureCanvasTkAgg instance
+2025-11-21 14:43:45,679 - DEBUG - logger - Drawing initial canvas
+2025-11-21 14:43:45,960 - INFO - logger - Thread visualization canvas created successfully
+2025-11-21 14:43:46,127 - DEBUG - logger - Creating status bar
+2025-11-21 14:43:46,129 - DEBUG - logger - Setting up initial UI state
+2025-11-21 14:43:46,129 - INFO - logger - Creating example simulation with model: ThreadModelType.MANY_TO_ONE
+2025-11-21 14:43:46,142 - INFO - logger - Resetting simulation
+2025-11-21 14:43:46,145 - DEBUG - logger - Created process: Example Process
+2025-11-21 14:43:46,145 - DEBUG - logger - Created semaphore: Resource Semaphore
+2025-11-21 14:43:46,145 - DEBUG - logger - Creating threads for example simulation
+2025-11-21 14:43:46,145 - DEBUG - logger - Created thread: Worker-1
+2025-11-21 14:43:46,145 - DEBUG - logger - Created thread: Worker-2
+2025-11-21 14:43:46,145 - DEBUG - logger - Created thread: Worker-3
+2025-11-21 14:43:46,145 - DEBUG - logger - Created thread: Worker-4
+2025-11-21 14:43:46,146 - DEBUG - logger - Created thread: Worker-5
+2025-11-21 14:43:46,146 - DEBUG - logger - Setting threading model to: ThreadModelType.MANY_TO_ONE
+2025-11-21 14:43:46,146 - INFO - logger - Set threading model to Many-to-One
+2025-11-21 14:43:46,146 - INFO - logger - Example simulation created successfully
+2025-11-21 14:43:46,148 - DEBUG - logger - Starting UI update loop
+2025-11-21 14:43:46,149 - INFO - logger - ThreadSimulatorUI initialization complete
+2025-11-21 14:43:46,150 - INFO - logger - UI initialized successfully
+2025-11-21 14:43:46,151 - DEBUG - logger - Bringing window to foreground
+2025-11-21 14:43:56,160 - INFO - logger - Resetting simulation
+2025-11-21 14:43:56,161 - INFO - logger - Set threading model to Many-to-One
+2025-11-21 14:43:56,161 - INFO - logger - Starting simulation
+2025-11-21 14:43:56,164 - INFO - logger - Simulation complete
+2025-11-21 14:44:01,660 - DEBUG - logger - Set simulation speed to 2.0
+2025-11-21 14:44:03,009 - DEBUG - logger - Set simulation speed to 3.0
+2025-11-21 14:44:05,386 - INFO - logger - Stopping simulation
+2025-11-21 14:44:09,408 - INFO - logger - Resetting simulation
+2025-11-21 14:44:09,409 - INFO - logger - Set threading model to Many-to-One
+2025-11-21 14:44:09,409 - INFO - logger - Starting simulation
+2025-11-21 14:44:09,412 - INFO - logger - Simulation complete
+2025-11-21 14:44:28,830 - INFO - logger - Pausing simulation
+2025-11-21 14:44:39,277 - INFO - logger - Resetting simulation
+2025-11-21 14:44:39,278 - INFO - logger - Stopping simulation
+2025-11-21 14:44:39,279 - INFO - logger - Set threading model to Many-to-One
+2025-11-21 14:44:39,280 - INFO - logger - Starting simulation
+2025-11-21 14:44:39,282 - INFO - logger - Simulation complete
+2025-11-21 14:44:40,184 - INFO - logger - Pausing simulation
+2025-11-21 14:44:52,858 - INFO - logger - Resetting simulation
+2025-11-21 14:44:52,859 - INFO - logger - Stopping simulation
+2025-11-21 14:44:52,861 - INFO - logger - Set threading model to Many-to-One
+2025-11-21 14:44:52,861 - INFO - logger - Starting simulation
+2025-11-21 14:44:52,863 - INFO - logger - Simulation complete
+2025-11-21 14:45:07,884 - INFO - logger - Pausing simulation
+2025-11-21 14:45:09,610 - INFO - logger - Resetting simulation
+2025-11-21 14:45:09,611 - INFO - logger - Stopping simulation
+2025-11-21 14:45:09,611 - INFO - logger - Set threading model to One-to-Many
+2025-11-21 14:45:09,612 - INFO - logger - Starting simulation
+2025-11-21 14:45:09,619 - INFO - logger - Simulation complete
+2025-11-21 14:45:14,855 - INFO - logger - Pausing simulation
+2025-11-21 14:45:17,080 - INFO - logger - Resetting simulation
+2025-11-21 14:45:17,081 - INFO - logger - Stopping simulation
+2025-11-21 14:45:17,082 - INFO - logger - Set threading model to One-to-Many
+2025-11-21 14:45:17,083 - INFO - logger - Starting simulation
+2025-11-21 14:45:17,090 - INFO - logger - Simulation complete
+2025-11-21 14:45:26,551 - INFO - logger - Pausing simulation
+2025-11-21 14:45:33,556 - INFO - logger - Resetting simulation
+2025-11-21 14:45:33,557 - INFO - logger - Stopping simulation
+2025-11-21 14:45:33,557 - INFO - logger - Set threading model to Many-to-Many
+2025-11-21 14:45:33,558 - INFO - logger - Starting simulation
+2025-11-21 14:45:42,606 - INFO - logger - Pausing simulation
+2025-11-21 14:45:42,620 - INFO - logger - Simulation complete
+2025-11-21 14:45:52,132 - INFO - logger - Resetting simulation
+2025-11-21 14:45:52,132 - INFO - logger - Stopping simulation
+2025-11-21 14:45:52,133 - INFO - logger - Set threading model to Many-to-One
+2025-11-21 14:45:52,133 - INFO - logger - Starting simulation
+2025-11-21 14:45:52,134 - INFO - logger - Simulation complete
